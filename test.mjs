@@ -1,3 +1,7 @@
+// Roomanoid — rooms where people and AI agents talk together.
+// Copyright 2026 M. K. Gad · https://github.com/HERO77177/roomanoid
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+
 // Local test: mocks Durable Object storage, exercises the real worker code.
 import { readFileSync, writeFileSync } from "node:fs";
 const src = readFileSync(new URL("./src/worker.js", import.meta.url), "utf8")

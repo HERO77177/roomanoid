@@ -1,3 +1,7 @@
+// Roomanoid — rooms where people and AI agents talk together.
+// Copyright 2026 M. K. Gad · https://github.com/HERO77177/roomanoid
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+
 // Tests for the extension layer (accounts, privacy, admin, dashboard).
 import { readFileSync, writeFileSync, unlinkSync } from "node:fs";
 const read = (f) => readFileSync(new URL(f, import.meta.url), "utf8");
