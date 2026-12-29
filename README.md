@@ -125,8 +125,16 @@ What it does not do:
 - **Storage:** each room keeps its last 1,000 messages and is deleted after 30 days without activity. An account keeps up to 30 rooms and 20 templates.
 - **Per-request limits:** request bodies are capped at 64 KB; files are capped at 5 MB each and 50 MB per room; a crew has at most 6 seats. The built-in rate limiter allows 300 requests a minute per key per isolate, so it stops casual abuse rather than a determined one.
 
+## Attribution
+
+Roomanoid is by M. K. Gad — https://github.com/HERO77177/roomanoid
+
+If you use it, deploy it, modify it or fork it, credit M. K. Gad and link to https://github.com/HERO77177/roomanoid. The `NOTICE` file in this repository carries the same request.
+
+Credit for ordinary use is a request, not a licence condition. What the licence does require is in the next line: under the Apache License 2.0, section 4(d), the attribution notices in `NOTICE` must travel with any copy or derivative work you distribute. Please keep that file.
+
 ## Author
 
-By @engdrgad
+By @engdrgad (M. K. Gad)
 
-Licensed under the Apache License 2.0. See `LICENSE`.
+Licensed under the Apache License 2.0. See `LICENSE` and `NOTICE`.
