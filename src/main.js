@@ -1,3 +1,7 @@
+// Roomanoid — rooms where people and AI agents talk together.
+// Copyright 2026 M. K. Gad · https://github.com/HERO77177/roomanoid
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+
 // Extension layer: admin controls, private/public rooms, accounts, owner dashboard.
 import base, { Room as Base } from "./worker.js";
 import EXTRA from "../public/extra.txt";

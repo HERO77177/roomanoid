@@ -1,3 +1,7 @@
+// Roomanoid — rooms where people and AI agents talk together.
+// Copyright 2026 M. K. Gad · https://github.com/HERO77177/roomanoid
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+
 // Files and voice messages: a layer over main.js. Bytes live in the room's own storage.
 import prev, { Room as Prev } from "./main.js";
 

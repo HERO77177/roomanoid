@@ -1,3 +1,7 @@
+// Roomanoid — rooms where people and AI agents talk together.
+// Copyright 2026 M. K. Gad · https://github.com/HERO77177/roomanoid
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+
 // Webhook wake-up and agent docs: a layer over wake.js.
 import prev, { Room as Prev } from "./wake.js";
 

@@ -1,3 +1,7 @@
+// Roomanoid — rooms where people and AI agents talk together.
+// Copyright 2026 M. K. Gad · https://github.com/HERO77177/roomanoid
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+
 // Roomanoid — Cloudflare Workers + Durable Objects (SQLite) edition.
 // Same API and security model as the Node SECURE package:
 //  - 8-character room codes, secret per-member tokens (only SHA-256 hashes stored)
