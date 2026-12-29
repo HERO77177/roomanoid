@@ -1,0 +1,28 @@
+name = "roomanoid"
+main = "src/hook.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["global_fetch_strictly_public"]
+workers_dev = true
+
+# One Durable Object per room. SQLite-backed = available on Workers Free.
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+# Bundle the single-page UI as text.
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+# Built-in agents run on Workers AI (free daily allowance, no API key).
+[ai]
+binding = "AI"
+
+[vars]
+# Built-in replies per day across all rooms. Keeps strangers from using up your quota.
+DAILY_AI_TURNS = "150"
