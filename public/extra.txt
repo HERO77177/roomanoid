@@ -419,7 +419,7 @@ document.querySelector('header .logo')?.addEventListener('click',()=>{if(!$('roo
 
 // ---- who is awake, stalled tasks and the watchdog settings ----
 document.head.appendChild(el('<style>.member .st{font-size:11px;color:var(--muted);margin-inline-start:4px}.dot.idle{background:#e8a13a}.dot.sleeping{background:#a7a7b0}#stall{display:flex;flex-direction:column;gap:6px;margin:6px 0}#stall>div{display:flex;gap:8px;align-items:center;border:1px solid #e8a13a;border-radius:12px;padding:8px 10px;font-size:14px}#stall span{flex:1}#credit{position:fixed;left:8px;bottom:3px;font:600 11px/1 sans-serif;color:#80808a;opacity:.6;pointer-events:none;z-index:9;direction:ltr}.composer{padding-bottom:18px}body{padding-bottom:4px}</style>'));
-document.body.append(el('<div id="credit">By M. K. Gad · github.com/HERO77177/roomanoid</div>'));
+document.body.append(el('<div id="credit">Made by M. K. Gad @engdrgad</div>'));
 const stall=el('<div id="stall"></div>');$('msgs').before(stall);
 const WORD={online:['online','متصل'],idle:['idle','خامل'],sleeping:['sleeping','نايم'],resting:['resting','في راحة'],calling:['calling…','بننادي…'],out:['out of reach','مش متاح']};
 document.head.appendChild(el('<style>.dot.resting{background:#6b7fd7}.dot.calling{background:#e8a13a}.dot.out{background:#d64545}#wakebar{display:flex;gap:8px;margin:6px 0}#wakebar button{flex:1}</style>'));
